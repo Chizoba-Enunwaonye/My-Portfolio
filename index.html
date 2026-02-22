@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chizoba | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">My Portfolio</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="icons">
+      <button id="themeToggle">🌙</button>
+      <button id="menuToggle">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="hero-img">
+    <img src="images/WhatsApp Image 2026-02-19 at 10.32.08 AM.jpeg" alt="Profile Image">
+  </div>
+  <div class="hero-text">
+    <h1>Hello, I am Chizoba, a Frontend Developer certified by BeTechnified.</h1>
+    <p>I build responsive and interactive websites using HTML, CSS, JavaScript, and Bootstrap.</p>
+
+    <div class="profile-icons">
+      <img src="images/phone-call.png" onclick="showPopup('phone')" alt="Phone">
+      <img src="images/social.png" onclick="showPopup('github')" alt="GitHub">
+      <img src="images/social (1).png" onclick="showPopup('linkedin')" alt="LinkedIn">
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">
+      <img src="images/html-5.png" alt="HTML">
+      <p>HTML</p>
+      <div class="progress"><span style="width:90%"></span></div>
+    </div>
+    <div class="skill">
+      <img src="images/css-3.png" alt="CSS">
+      <p>CSS</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <img src="images/java-script.png" alt="JavaScript">
+      <p>JavaScript</p>
+      <div class="progress"><span style="width:65%"></span></div>
+    </div>
+    <div class="skill">
+      <img src="images/bootstrap.png" alt="Bootstrap">
+      <p>Bootstrap</p>
+      <div class="progress"><span style="width:65%"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <img src="images/Screenshot 2026-02-22 200823.png" alt="Contact Form">
+      <h3>Contact Form</h3>
+      <p>A responsive form that collects user details and validates input using JavaScript.</p>
+    </div>
+    <div class="project-card">
+      <img src="images/Screenshot 2026-02-22 200651.png" alt="Landing Page">
+      <h3>Landing Page</h3>
+      <p>A modern landing page layout built with Flexbox and Grid including buttons and responsive design.</p>
+    </div>
+    <div class="project-card">
+      <img src="images/Screenshot 2026-02-22 215748.png" alt="Personal Portfolio">
+      <h3>Personal Portfolio</h3>
+      <p>An interactive portfolio showcasing skills, projects, and profile with dark mode toggle.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <textarea id="message" placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+    <p id="formMessage"></p>
+  </form>
+</section>
+
+<!-- POPUP FOR PROFILE ICONS -->
+<div id="popupInfo"></div>
+
+<footer>
+  © 2026 Chizoba | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
